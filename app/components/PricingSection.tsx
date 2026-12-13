@@ -1,4 +1,3 @@
-
 const priceItems = [
   { name: "2-Month Mentorship", price: "₹40,000" },
   { name: "E-commerce Website", price: "₹20,000" },
@@ -23,8 +22,8 @@ export default function PricingSection() {
             <span className="text-[#008B8B]"> One Complete Program.</span>
           </h2>
           <p className="text-gray-400 mt-5 text-lg">
-            Instead of figuring out every part of the business separately,
-            get your brand-building ecosystem under one program.
+            Instead of figuring out every part of the business separately, get
+            your brand-building ecosystem under one program.
           </p>
         </div>
 
@@ -76,7 +75,8 @@ export default function PricingSection() {
           </div>
 
           <a
-            href="#apply"
+            href="https://wa.me/919217798078?text=Hi%20T-ADDA%2C%20I%20want%20to%20know%20more%20about%20the%20Clothing%20Brand%20Launch%20Program."
+            target="_blank"
             className="block text-center bg-[#111111] text-white rounded-xl py-4 px-6 font-bold mt-7 hover:bg-[#008B8B] transition-colors"
           >
             Apply for the Program

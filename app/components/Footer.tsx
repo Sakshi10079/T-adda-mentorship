@@ -22,14 +22,6 @@ export default function Footer() {
               towards building a clothing brand through mentorship,
               infrastructure and fulfilment support.
             </p>
-            <a
-              href="https://www.t-adda.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block text-[#008B8B] text-sm font-semibold mt-5 hover:text-[#DAA520]"
-            >
-              www.t-adda.com
-            </a>
           </div>
 
           {/* Quick links */}
@@ -70,17 +62,6 @@ export default function Footer() {
                   className="hover:text-white"
                 >
                   contact@t-adda.com
-                </a>
-              </p>
-              <p>
-                Website:{" "}
-                <a
-                  href="https://www.t-adda.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-white"
-                >
-                  t-adda.com
                 </a>
               </p>
             </div>
