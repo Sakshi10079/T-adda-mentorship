@@ -27,14 +27,14 @@ export default function FinalCTASection() {
 
             <div className="flex flex-col sm:flex-row justify-center gap-4 mt-9">
               <a
-                href="tel:9217798078"
+                href="tel:9220163256"
                 className="bg-[#008B8B] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#006f6f] transition-colors"
               >
                 Call Us to Get Started
               </a>
 
               <a
-                href="https://wa.me/919217798078?text=Hi%20T-ADDA%2C%20I%20am%20interested%20in%20the%20Clothing%20Brand%20Launch%20Program."
+                href="https://wa.me/919220163256?text=Hi%20T-ADDA%2C%20I%20am%20interested%20in%20the%20Clothing%20Brand%20Launch%20Program."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-white/30 text-white px-8 py-4 rounded-xl font-bold hover:bg-white/10 transition-colors"

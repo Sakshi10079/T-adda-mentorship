@@ -75,7 +75,7 @@ export default function PricingSection() {
           </div>
 
           <a
-            href="https://wa.me/919217798078?text=Hi%20T-ADDA%2C%20I%20want%20to%20know%20more%20about%20the%20Clothing%20Brand%20Launch%20Program."
+            href="https://wa.me/919220163256?text=Hi%20T-ADDA%2C%20I%20want%20to%20know%20more%20about%20the%20Clothing%20Brand%20Launch%20Program."
             target="_blank"
             className="block text-center bg-[#111111] text-white rounded-xl py-4 px-6 font-bold mt-7 hover:bg-[#008B8B] transition-colors"
           >

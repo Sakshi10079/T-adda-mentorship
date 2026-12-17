@@ -43,7 +43,7 @@ export default function Navbar() {
 
         {/* Desktop CTA */}
         <a
-          href="https://wa.me/919217798078?text=Hi%20T-ADDA%2C%20I%20am%20interested%20in%20the%20Clothing%20Brand%20Launch%20Program."
+          href="https://wa.me/919220163256?text=Hi%20T-ADDA%2C%20I%20am%20interested%20in%20the%20Clothing%20Brand%20Launch%20Program."
           target="_blank"
           className="hidden md:inline-flex bg-[#008B8B] text-white px-5 py-3 rounded-lg text-sm font-semibold hover:bg-[#006f6f] transition-colors"
         >
@@ -94,7 +94,7 @@ export default function Navbar() {
             ))}
 
             <a
-              href="#apply"
+              href="https://wa.me/919220163256?text=Hi%20T-ADDA%2C%20I%20am%20interested%20in%20the%20Clothing%20Brand%20Launch%20Program."
               onClick={() => setMenuOpen(false)}
               className="mt-3 bg-[#008B8B] text-white text-center px-5 py-3 rounded-lg text-sm font-semibold hover:bg-[#006f6f] transition-colors"
             >

@@ -29,7 +29,7 @@ export default function HeroSection() {
             <video
               className="w-full h-full object-cover"
               src="/video/Mentorship.mp4"
-              autoPlay
+              poster="/video/mentorship-cover.jpeg"
               muted
               loop
               playsInline
@@ -55,7 +55,7 @@ export default function HeroSection() {
 function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/919217798078?text=Hi%20T-ADDA%2C%20I%20want%20to%20know%20more%20about%20the%20Clothing%20Brand%20Launch%20Program."
+      href="https://wa.me/919220163256?text=Hi%20T-ADDA%2C%20I%20want%20to%20know%20more%20about%20the%20Clothing%20Brand%20Launch%20Program."
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-2 bg-[#008B8B] text-white px-6 py-3 rounded-lg font-semibold text-sm md:text-base hover:bg-[#006f6f] transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5"
